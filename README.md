@@ -17,6 +17,8 @@ assets/img/logos      Logo Guiglass y Glasstech
 assets/img/og-*.jpg   Imagen al compartir en redes (1200×630)
 assets/icons          Íconos del sitio (favicon.ico en la raíz)
 robots.txt, sitemap.xml
+_config.yml           Excluye README y MANUAL-GTM del sitio publicado (GitHub Pages)
+src/                  Imágenes del sitio anterior, temporales (ver Lanzamiento)
 ```
 
 ## Cómo editar
@@ -64,7 +66,7 @@ Pasos en GTM: revisar qué etiquetas tiene hoy el contenedor (evitar duplicar la
 
 1. Respaldar el sitio actual (archivos y carpeta `src/`).
 2. Probar la nueva versión en una dirección de prueba con `<meta name="robots" content="noindex">` y sin cargar GTM de producción. Quitar el `noindex` al lanzar.
-3. El sitio anterior tenía una sola URL (`/`), así que no hay páginas que redirigir. Las imágenes viejas (`/src/img/...`, `/src/icon.jpg`) conviene mantenerlas unas semanas por si algún perfil o buscador las usa.
+3. El sitio anterior tenía una sola URL (`/`), así que no hay páginas que redirigir. Las imágenes viejas (`/src/img/...`, `/src/icon.jpg`) conviene mantenerlas unas semanas por si algún perfil o buscador las usa. Pasado ese plazo, eliminar la carpeta `src/`.
 4. Elegir una sola versión del dominio (con o sin `www`) y redirigir la otra con 301. Forzar HTTPS.
 5. Verificar el dominio en Google Search Console, enviar `sitemap.xml` y revisar la cobertura a los pocos días.
 6. Crear o completar el perfil de Google Business y enlazarlo con el sitio.
