@@ -1,0 +1,5 @@
+# Configuración de GitHub Pages (Jekyll).
+# Archivos del repositorio que no deben publicarse en el sitio.
+exclude:
+  - README.md
+  - MANUAL-GTM.md
